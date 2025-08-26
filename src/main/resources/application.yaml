@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: template
+
+  devtools:
+    restart:
+      enabled: true
+
+  main:
+    lazy-initialization: true
